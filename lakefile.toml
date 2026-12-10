@@ -1,0 +1,14 @@
+name = "group_rocp_lean"
+defaultTargets = ["Proof"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "Proof"
